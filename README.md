@@ -6,7 +6,8 @@
 ### About Me
 - 🔹 Passionate about turning ideas into code  
 - 🔹 Always exploring new technologies  
-- 🔹 Coffee enthusiast ☕ and occasional gamer 🎮  
+- 🔹 Coffee enthusiast ☕ and occasional gamer 🎮
+- 🔹 Interested in cybersecurity
 
 ---
 
