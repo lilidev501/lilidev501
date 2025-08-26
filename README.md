@@ -1,16 +1,22 @@
-## Hi there 👋
+<h1>Hi, I’m Lili! 👋</h1>
+<p>💻 Software developer | 🌟 Learner | 🚀 Creator</p>
 
-<!--
-**lilidev501/lilidev501** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### About Me
+- 🔹 Passionate about turning ideas into code  
+- 🔹 Always exploring new technologies  
+- 🔹 Coffee enthusiast ☕ and occasional gamer 🎮  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Skills & Tools
+| Languages | Frameworks | Tools |
+|-----------|------------|-------|
+| Python 🐍 | React ⚛️ | Git & GitHub 🏷️ |
+| JavaScript ✨ |  | VS Code 💻 |
+| HTML & CSS 🎨 | |  |
+
+---
+
+*"Code is like humor. When you have to explain it, it’s bad."* — Cory House
