@@ -1,7 +1,4 @@
 <h1>Hi, I’m Lili! 👋</h1>
-<p>💻 Software developer | 🌟 Learner | 🚀 Creator</p>
-
----
 
 ### About Me
 - 🔹 Passionate about turning ideas into code  
